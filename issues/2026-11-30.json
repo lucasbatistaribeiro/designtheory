@@ -1,0 +1,307 @@
+{
+  "date": "2026-11-30",
+  "subject": "Design Theory — edição de 30 de novembro de 2026",
+  "total": 24,
+  "groups": {
+    "UX & Pesquisa": [
+      {
+        "title": "How I use AI as a solo designer",
+        "url": "https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e",
+        "meta_line": "`UX Collective` · 27/11 · Teisanu Tudor",
+        "source_name": "UX Collective",
+        "source_category": "UX & Pesquisa",
+        "summary": "Things that work well, and things that kind of failed. I’ve been part of a growing 30+ strong design team for 6 years — a great team with a wide skill set, within a large organization. When AI became popular, Figma Make was the natural thing to try, as it lived within Figma, with a few specks of usage in Gemini and…",
+        "author": "Teisanu Tudor",
+        "score": 3.109,
+        "published": "2026-11-27T11:22:26+00:00",
+        "published_label": "27/11"
+      },
+      {
+        "title": "We’ve designed away the disagreement",
+        "url": "https://uxdesign.cc/weve-designed-away-the-disagreement-df7602d58434",
+        "meta_line": "`UX Collective` · 30/11 · Aurélie Radom",
+        "source_name": "UX Collective",
+        "source_category": "UX & Pesquisa",
+        "summary": "What happens when algorithms and AI assistants stop challenging the way we think?",
+        "author": "Aurélie Radom",
+        "score": 1.975,
+        "published": "2026-11-30T22:28:09+00:00",
+        "published_label": "30/11"
+      },
+      {
+        "title": "What AI is doing to us, How to write skills, Are we building better things",
+        "url": "https://uxdesign.cc/what-ai-is-doing-to-us-how-to-write-skills-are-we-building-better-things-4b1cafb424e8",
+        "meta_line": "`UX Collective` · 30/11 · Fabricio Teixeira",
+        "source_name": "UX Collective",
+        "source_category": "UX & Pesquisa",
+        "summary": "Weekly curated resources for designers — thinkers and makers. This is an experimental series written by designers who are living through this like everyone else, struggling, learning, and unlearning along the way. In a way, it’s also an evolution of the State of UX we used to publish here on the UX Collective at the…",
+        "author": "Fabricio Teixeira",
+        "score": 1.886,
+        "published": "2026-11-30T13:57:47+00:00",
+        "published_label": "30/11"
+      },
+      {
+        "title": "Usability Testing 101",
+        "url": "https://www.nngroup.com/articles/usability-testing-101/",
+        "meta_line": "`Nielsen Norman Group` · 27/11 · Kate Moran, Maria Rosala",
+        "source_name": "Nielsen Norman Group",
+        "source_category": "UX & Pesquisa",
+        "summary": "Usability testing involves watching people use a design to uncover problems and opportunities. Anyone on a product team can learn this",
+        "author": "Kate Moran, Maria Rosala",
+        "score": 1.635,
+        "published": "2026-11-27T17:00:00+00:00",
+        "published_label": "27/11"
+      },
+      {
+        "title": "Data Analysis: Techniques, Tools, and Processes",
+        "url": "https://ixdf.org/literature/article/data-analysis-techniques",
+        "meta_line": "`Interaction Design Foundation` · 29/11",
+        "source_name": "Interaction Design Foundation",
+        "source_category": "UX & Pesquisa",
+        "summary": "Data analysis is one of those terms that “is what it sounds like,” although there’s more to it than may meet the eye. In any case, it’s a valuable skill for making better decisions—a skill that you can bring to bear on both your professional and personal life, from personal budgeting to analyzing customer experiences.…",
+        "author": "",
+        "score": 1.492,
+        "published": "2026-11-29T16:00:00+00:00",
+        "published_label": "29/11"
+      },
+      {
+        "title": "What is a Sitemap in UX Design?",
+        "url": "https://ixdf.org/literature/article/ux-sitemap",
+        "meta_line": "`Interaction Design Foundation` · 29/11",
+        "source_name": "Interaction Design Foundation",
+        "source_category": "UX & Pesquisa",
+        "summary": "A UX sitemap is a visual tool that’s a handy aid for you as a user experience (UX) designer. It doesn’t just organize a website's content and structure—in how it displays how web pages connect and relate—but identifies gaps and prioritizes content, too. From that, it’s a great aid to nurture a good, solid, cohesive…",
+        "author": "",
+        "score": 1.482,
+        "published": "2026-11-29T15:00:00+00:00",
+        "published_label": "29/11"
+      },
+      {
+        "title": "User Personas vs Customer Personas: What's the Difference?",
+        "url": "https://ixdf.org/literature/article/user-personas-vs-customer",
+        "meta_line": "`Interaction Design Foundation` · 27/11",
+        "source_name": "Interaction Design Foundation",
+        "source_category": "UX & Pesquisa",
+        "summary": "Personas drive both the products users love and the campaigns buyers trust. But mix them up—using a customer persona to solve a UX challenge—and you'll build solutions that miss the mark. Both personas have names, photos, and stories; both seem to represent your audience. Yet, confusing them leads to weak products and…",
+        "author": "",
+        "score": 1.004,
+        "published": "2026-11-27T12:00:00+00:00",
+        "published_label": "27/11"
+      }
+    ],
+    "Web & Front-end": [
+      {
+        "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
+        "url": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
+        "meta_line": "`Smashing Magazine` · 30/11 · hello@smashingmagazine.com (Cosima Mielke)",
+        "source_name": "Smashing Magazine",
+        "source_category": "Web & Front-end",
+        "summary": "With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!",
+        "author": "hello@smashingmagazine.com (Cosima Mielke)",
+        "score": 2.214,
+        "published": "2026-11-30T10:00:00+00:00",
+        "published_label": "30/11"
+      },
+      {
+        "title": "CSS timeline-scope: One Scroll, Multiple Carousels",
+        "url": "https://css-tricks.com/css-timeline-scope-multiple-carousels/",
+        "meta_line": "`CSS-Tricks` · 30/11 · Preethi",
+        "source_name": "CSS-Tricks",
+        "source_category": "Web & Front-end",
+        "summary": "When an element tracks a timeline, like a scroll timeline or view timeline, that timeline can drive an animation in any of the parent element’s children or descendants because they’re all in scope. One scroll, many elements. CSS timeline-scope: One Scroll, Multiple Carousels originally handwritten and published with…",
+        "author": "Preethi",
+        "score": 1.895,
+        "published": "2026-11-30T14:51:09+00:00",
+        "published_label": "30/11"
+      },
+      {
+        "title": "Sliding Tiles, a Sticky Note in the Wind and a Clock Full of Shapes: Building Loopsii",
+        "url": "https://tympanus.net/codrops/2026/11/28/loopsii/",
+        "meta_line": "`Codrops` · 28/11 · Stas Bondar",
+        "source_name": "Codrops",
+        "source_category": "Web & Front-end",
+        "summary": "How the Loopsii landing page was designed and built, from the first references to its sliding tiles, sticky-note pricing and WebGPU clock",
+        "author": "Stas Bondar",
+        "score": 1.316,
+        "published": "2026-11-28T07:12:30+00:00",
+        "published_label": "28/11"
+      },
+      {
+        "title": "Using light-dark() without getting caught out",
+        "url": "https://css-tricks.com/using-light-dark-without-getting-caught-out/",
+        "meta_line": "`CSS-Tricks` · 27/11 · Geoff Graham",
+        "source_name": "CSS-Tricks",
+        "source_category": "Web & Front-end",
+        "summary": "I honestly hadn't thought about \"getting caught\" by light-dark() — particularly when leaning heavily on it for this site — but Martin Underhill explains the user and rendering considerations, making me reflect on my choices as well. Using light-dark() without getting caught out originally handwritten and published…",
+        "author": "Geoff Graham",
+        "score": 1.158,
+        "published": "2026-11-27T16:01:31+00:00",
+        "published_label": "27/11"
+      },
+      {
+        "title": "Build Like an Agency, Think as an Individual: Introducing Neue Academy",
+        "url": "https://tympanus.net/codrops/2026/11/27/neue-academy/",
+        "meta_line": "`Codrops` · 27/11 · Niccolò Miranda",
+        "source_name": "Codrops",
+        "source_category": "Web & Front-end",
+        "summary": "Neue Academy opens on December 1 with tailored learning Paths, bundled tools, its own AI products and weekly live events",
+        "author": "Niccolò Miranda",
+        "score": 1.139,
+        "published": "2026-11-27T14:16:17+00:00",
+        "published_label": "27/11"
+      }
+    ],
+    "Arquitetura & Ambiente": [
+      {
+        "title": "13 must-see design installations during Miami art week 2026",
+        "url": "https://www.dezeen.com/2026/11/30/13-design-installations-miami-art-week-2026/",
+        "meta_line": "`Dezeen` · 30/11 · Ellen Eberhardt",
+        "source_name": "Dezeen",
+        "source_category": "Arquitetura & Ambiente",
+        "summary": "Brands including Lego and Play-Doh, established and emerging designers such as SOM and Office of Tangible Space and a giant disco ball are descending on Miami for this year's annual art week. As is tradition in Miami this time of year, a slew of art fairs, including Art Basel, design installations and events will run",
+        "author": "Ellen Eberhardt",
+        "score": 2.962,
+        "published": "2026-11-30T21:17:03+00:00",
+        "published_label": "30/11"
+      },
+      {
+        "title": "Five novelty streetwear products that add a touch of fun to the everyday",
+        "url": "https://www.dezeen.com/2026/11/28/novelty-streetwear-products-elevate-everyday/",
+        "meta_line": "`Dezeen` · 28/11 · Cajsa Carlson",
+        "source_name": "Dezeen",
+        "source_category": "Arquitetura & Ambiente",
+        "summary": "For our latest roundup, we have gathered five unusual streetwear designs by big brands, from a hoodie designed to smuggle Chipotle burritos in to Crocs shaped like giant Lego bricks",
+        "author": "Cajsa Carlson",
+        "score": 2.345,
+        "published": "2026-11-28T10:00:00+00:00",
+        "published_label": "28/11"
+      },
+      {
+        "title": "“A lit landmark can become a meeting point, backdrop, destination or symbol” says Signify’s Sameer Sodhi",
+        "url": "https://www.dezeen.com/2026/11/30/landmark-backdrop-destination-symbol-signifys-sameer-sodhi/",
+        "meta_line": "`Dezeen` · 30/11 · Dezeen staff",
+        "source_name": "Dezeen",
+        "source_category": "Arquitetura & Ambiente",
+        "summary": "The right lighting design can transform a building’s identity into one that responds to events or celebrations rather than just “existing within them”, says Signify’s Sameer Sodhi. Sodhi, who is business leader, Entertainment and Color Kinetics at Signify, explained that architecture has two very different identities:…",
+        "author": "Dezeen staff",
+        "score": 1.959,
+        "published": "2026-11-30T21:00:00+00:00",
+        "published_label": "30/11"
+      }
+    ],
+    "Curadoria": [
+      {
+        "title": "Design.md VS Code Extension",
+        "url": "https://christianoliff.com/blog/design-md-vs-code-extension/",
+        "meta_line": "`Sidebar` · 27/11",
+        "source_name": "Sidebar",
+        "source_category": "Curadoria",
+        "summary": "A VS Code extension that adds linting, autocomplete and a rich preview for design.md design system files",
+        "author": "",
+        "score": 3.249,
+        "published": "2026-11-27T06:43:31+00:00",
+        "published_label": "27/11"
+      },
+      {
+        "title": "The Slopnami is an accessibility problem",
+        "url": "https://www.soren.work/writing/the-slopnami-is-an-accessibility-problem/",
+        "meta_line": "`Sidebar` · 25/11",
+        "source_name": "Sidebar",
+        "source_category": "Curadoria",
+        "summary": "Automation that saves the sender time usually spends someone else’s. Disabled people have the least margin to absorb it",
+        "author": "",
+        "score": 2.868,
+        "published": "2026-11-25T09:06:25+00:00",
+        "published_label": "25/11"
+      },
+      {
+        "title": "Live session on how OpenAI ships to a billion users",
+        "url": "https://bit.ly/side-chr1",
+        "meta_line": "`Sidebar` · 30/11",
+        "source_name": "Sidebar",
+        "source_category": "Curadoria",
+        "summary": "OpenAI joins Chromatic to talk about building and shipping UI at startup speed. Live Thursday, Dec 10, 1 PM ET. Register in link",
+        "author": "",
+        "score": 1.46,
+        "published": "2026-11-30T08:08:00+00:00",
+        "published_label": "30/11"
+      }
+    ],
+    "Design de Produto": [
+      {
+        "title": "Industrial Design Case Study: Alessandro Stabile's More Humanist Exoskeleton",
+        "url": "https://www.core77.com/posts/146043/Industrial-Design-Case-Study-Alessandro-Stabiles-More-Humanist-Exoskeleton",
+        "meta_line": "`Core77` · 30/11 · Rain Noe",
+        "source_name": "Core77",
+        "source_category": "Design de Produto",
+        "summary": "\"Over the past three years,\" writes Italian industrial designer Alessandro Stabile , \"I have worked with the Istituto Italiano di Tecnologia to develop, on behalf of INAIL, the new design of the XoTrunk Vest exoskeleton. Tackling this design challenge was a privilege for me, because it allowed me to reflect on one of…",
+        "author": "Rain Noe",
+        "score": 3.907,
+        "published": "2026-11-30T16:00:00+00:00",
+        "published_label": "30/11"
+      },
+      {
+        "title": "The Shade of a Tree, in Sheet Form",
+        "url": "https://www.core77.com/posts/146040/The-Shade-of-a-Tree-in-Sheet-Form",
+        "meta_line": "`Core77` · 30/11 · Rain Noe",
+        "source_name": "Core77",
+        "source_category": "Design de Produto",
+        "summary": "As in America, Japan is experiencing a shortage of tradespeople. Eager to retain workers, Japanese homebuilding company Polus Group has an arm dedicated to researching their workers' pain points. The workers \"have expressed their distress, saying, 'My body can't take it anymore,'\" the company reports, \"and with the…",
+        "author": "Rain Noe",
+        "score": 1.897,
+        "published": "2026-11-30T15:00:00+00:00",
+        "published_label": "30/11"
+      },
+      {
+        "title": "From Germany, a Tool Vest Rather Than a Tool Belt",
+        "url": "https://www.core77.com/posts/146035/From-Germany-a-Tool-Vest-Rather-Than-a-Tool-Belt",
+        "meta_line": "`Core77` · 30/11 · Rain Noe",
+        "source_name": "Core77",
+        "source_category": "Design de Produto",
+        "summary": "In America, tradespeople typically wear tool belts to keep their tools at hand. Wearing loaded belts can get cumbersome, but like American cops with their duty belts, tradies get used to it. German workwear company Strauss feels it's better to wear tools on the torso. Thus their Tool Vest , which they refer to as \"a…",
+        "author": "Rain Noe",
+        "score": 1.886,
+        "published": "2026-11-30T14:00:00+00:00",
+        "published_label": "30/11"
+      }
+    ],
+    "Visual & Branding": [
+      {
+        "title": "The Daily Heller: The Energy of an Electric Book",
+        "url": "https://www.printmag.com/daily-heller/the-daily-heller-energy-electric-book/",
+        "meta_line": "`PRINT Magazine` · 30/11 · Steven Heller",
+        "source_name": "PRINT Magazine",
+        "source_category": "Visual & Branding",
+        "summary": "Daniel Kondo on 'Electricta.'",
+        "author": "Steven Heller",
+        "score": 1.866,
+        "published": "2026-11-30T12:00:00+00:00",
+        "published_label": "30/11"
+      },
+      {
+        "title": "The Daily Heller: Introducing “Potty Mouth,” the Novel New Novelty",
+        "url": "https://www.printmag.com/daily-heller/the-daily-heller-introducing-potty-mouth/",
+        "meta_line": "`PRINT Magazine` · 27/11 · Steven Heller",
+        "source_name": "PRINT Magazine",
+        "source_category": "Visual & Branding",
+        "summary": "… A bucket list item",
+        "author": "Steven Heller",
+        "score": 1.122,
+        "published": "2026-11-27T12:39:00+00:00",
+        "published_label": "27/11"
+      },
+      {
+        "title": "This Shrek merch will help you forget Shrek 5's weird character design failures",
+        "url": "https://www.creativebloq.com/deals/this-shrek-merch-will-help-you-forget-shrek-5s-weird-character-design-failures",
+        "meta_line": "`Creative Bloq` · 30/11 · Ian Dean",
+        "source_name": "Creative Bloq",
+        "source_category": "Visual & Branding",
+        "summary": "Get sneaky price drops on the original 6-film set and Lego, and remind yourself why you love OG Shrek, Donkey and Puss in Boots",
+        "author": "Ian Dean",
+        "score": 0.951,
+        "published": "2026-11-30T15:30:00+00:00",
+        "published_label": "30/11"
+      }
+    ]
+  }
+}
