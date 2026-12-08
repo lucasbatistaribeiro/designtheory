@@ -1,5 +1,6 @@
 # Edições
 
+- [7 de dezembro de 2026](2026-12-07.md) — 24 itens
 - [30 de novembro de 2026](2026-11-30.md) — 24 itens
 - [23 de novembro de 2026](2026-11-23.md) — 24 itens
 - [16 de novembro de 2026](2026-11-16.md) — 24 itens

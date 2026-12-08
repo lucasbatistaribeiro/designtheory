@@ -1,0 +1,311 @@
+{
+  "date": "2026-12-07",
+  "subject": "Design Theory — edição de 7 de dezembro de 2026",
+  "total": 24,
+  "groups": {
+    "UX & Pesquisa": [
+      {
+        "title": "Design Systems 101",
+        "url": "https://www.nngroup.com/articles/design-systems-101/",
+        "meta_line": "`Nielsen Norman Group` · 04/12 · Therese Fessenden",
+        "source_name": "Nielsen Norman Group",
+        "source_category": "UX & Pesquisa",
+        "summary": "A design system is a set of standards for managing design at scale, reducing redundancy and creating a shared language and visual consistency across channels",
+        "author": "Therese Fessenden",
+        "score": 10.046,
+        "published": "2026-12-04T18:00:00+00:00",
+        "published_label": "04/12"
+      },
+      {
+        "title": "The people who hold design systems together",
+        "url": "https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f694111",
+        "meta_line": "`UX Collective` · 04/12 · Chris R Becker",
+        "source_name": "UX Collective",
+        "source_category": "UX & Pesquisa",
+        "summary": "A discussion of the role of “glue people” in design systems",
+        "author": "Chris R Becker",
+        "score": 7.116,
+        "published": "2026-12-04T12:18:47+00:00",
+        "published_label": "04/12"
+      },
+      {
+        "title": "Hope lies where autocracies fail",
+        "url": "https://uxdesign.cc/hope-lies-where-autocracies-fail-13e7c0fd370b",
+        "meta_line": "`UX Collective` · 03/12 · Pekka Oskari Puhakka",
+        "source_name": "UX Collective",
+        "source_category": "UX & Pesquisa",
+        "summary": "In 2019 I argued that adaptability at the grass-roots level outlives rule from the top. LLMs could serve either side, depending on us. Are we heading for tragedy or will we flourish? In my previous few articles I have hinted at going back to exploring whether design systems could become the glue between the thinking…",
+        "author": "Pekka Oskari Puhakka",
+        "score": 6.967,
+        "published": "2026-12-03T22:02:20+00:00",
+        "published_label": "03/12"
+      },
+      {
+        "title": "UX Research Cheat Sheet",
+        "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/",
+        "meta_line": "`Nielsen Norman Group` · 04/12 · Susan Farrell, Maria Rosala",
+        "source_name": "Nielsen Norman Group",
+        "source_category": "UX & Pesquisa",
+        "summary": "Use this cheat sheet to choose UX research methods and activities for each stage of product development: Discover, Explore, Test, and Listen",
+        "author": "Susan Farrell, Maria Rosala",
+        "score": 4.446,
+        "published": "2026-12-04T18:00:00+00:00",
+        "published_label": "04/12"
+      },
+      {
+        "title": "Common UX Research Interview Questions",
+        "url": "https://ixdf.org/literature/article/common-ux-research-interview-questions",
+        "meta_line": "`Interaction Design Foundation` · 03/12",
+        "source_name": "Interaction Design Foundation",
+        "source_category": "UX & Pesquisa",
+        "summary": "If you’ve got an interview invitation for the role of UX (user experience) researcher at the organization you want to get into, well done! Your UX portfolio—one major part of why they’re interested in you—may have done the trick, but what about the UX research interview questions the hirers are going to have for you?…",
+        "author": "",
+        "score": 2.586,
+        "published": "2026-12-03T13:00:00+00:00",
+        "published_label": "03/12"
+      },
+      {
+        "title": "Start Your UX Journey: Essential Insights for Success",
+        "url": "https://ixdf.org/literature/article/top-insights-ixdf-user-experience-course",
+        "meta_line": "`Interaction Design Foundation` · 06/12",
+        "source_name": "Interaction Design Foundation",
+        "source_category": "UX & Pesquisa",
+        "summary": "One in three consumers (32%) will abandon a brand they love after a single poor experience—yes, all it takes is just one bad experience. It’s a statistic that drives home the point that designers can’t afford to gamble against user feedback. What users think is a reality that’s total for you as a designer, and so…",
+        "author": "",
+        "score": 2.323,
+        "published": "2026-12-06T09:00:00+00:00",
+        "published_label": "06/12"
+      },
+      {
+        "title": "Why do we hate greed but love getting rich?",
+        "url": "https://uxdesign.cc/why-do-we-hate-greed-but-love-getting-rich-ef5f6ca6202b",
+        "meta_line": "`UX Collective` · 07/12 · Nicole Alexandra Michaelis",
+        "source_name": "UX Collective",
+        "source_category": "UX & Pesquisa",
+        "summary": "Maybe it’s time we stopped pretending and used the same word for everyone The greedy dragon of our times, Uniqlo vest and all (made with Claude) The only cardinal sin we throw parties for. We learn early that greed is ugly. It’s the dragon asleep on the gold, the man in the top hat on the Monopoly box, the annoying…",
+        "author": "Nicole Alexandra Michaelis",
+        "score": 1.948,
+        "published": "2026-12-07T20:12:34+00:00",
+        "published_label": "07/12"
+      },
+      {
+        "title": "How We Use Long-Term Memory and How it Informs Us Who We Are",
+        "url": "https://ixdf.org/literature/article/how-long-term-memory-informs-us-who-we-are",
+        "meta_line": "`Interaction Design Foundation` · 06/12",
+        "source_name": "Interaction Design Foundation",
+        "source_category": "UX & Pesquisa",
+        "summary": "The sensory, short-term, and long-term components of memory come from the well-established multi-store model of memory, first proposed by Atkinson and Shiffrin in the late 1960s (see below for the original paper). While not without its detractors, it is still the most commonly accepted description of how our memories…",
+        "author": "",
+        "score": 1.47,
+        "published": "2026-12-06T14:00:00+00:00",
+        "published_label": "06/12"
+      }
+    ],
+    "Arquitetura & Ambiente": [
+      {
+        "title": "Elmo Studios creates \"industrial yet polished\" electric bike showroom in Queens",
+        "url": "https://www.dezeen.com/2026/12/07/elmo-studios-infinite-machine-electric-bike-showroom-headquarters-queens/",
+        "meta_line": "`Dezeen` · 07/12 · Dan Howarth",
+        "source_name": "Dezeen",
+        "source_category": "Arquitetura & Ambiente",
+        "summary": "New York architecture practice Elmo Studios has reimagined an abandoned woodworking warehouse in Brooklyn as a hybrid showroom, workshop and office for electric bike brand Infinite Machine",
+        "author": "Dan Howarth",
+        "score": 2.925,
+        "published": "2026-12-07T18:00:00+00:00",
+        "published_label": "07/12"
+      },
+      {
+        "title": "Meta's Muse Charm goes on sale as design team seeks to \"build trust in the model\"",
+        "url": "https://www.dezeen.com/2026/12/07/metas-muse-charm-design-team-interview/",
+        "meta_line": "`Dezeen` · 07/12 · Ben Dreith",
+        "source_name": "Dezeen",
+        "source_category": "Arquitetura & Ambiente",
+        "summary": "To build a design around its AI platform, Muse, Meta recruited two former Apple design execs. Here, they detail the device's design and the importance of hardware in making AI mainstream",
+        "author": "Ben Dreith",
+        "score": 1.899,
+        "published": "2026-12-07T15:30:00+00:00",
+        "published_label": "07/12"
+      },
+      {
+        "title": "PRA tops rammed-earth walls of Chinese distillery with sail-shaped roofs",
+        "url": "https://www.dezeen.com/2026/12/07/chunan-distillery-pra/",
+        "meta_line": "`Dezeen` · 07/12 · Jon Astbury",
+        "source_name": "Dezeen",
+        "source_category": "Arquitetura & Ambiente",
+        "summary": "Sweeping sail-shaped roofs clad in copper-toned aluminium tiles shelter Chun'an Distillery in China, completed by local studio Project for Research & Architecture",
+        "author": "Jon Astbury",
+        "score": 1.858,
+        "published": "2026-12-07T11:30:00+00:00",
+        "published_label": "07/12"
+      }
+    ],
+    "Design de Produto": [
+      {
+        "title": "Core77 Weekly Roundup (11-30-26 to 12-4-26)",
+        "url": "https://www.core77.com/posts/146039/Core77-Weekly-Roundup-11-30-26-to-12-4-26",
+        "meta_line": "`Core77` · 04/12 · Rain Noe",
+        "source_name": "Core77",
+        "source_category": "Design de Produto",
+        "summary": "Here's what we looked at this week: From Germany, a Tool Vest rather than a tool belt. The shade of a tree, in sheet form. Polus Group's Slit-Cool was designed to keep construction workers cool. Industrial design case study: Alessandro Stabile's more humanist exoskeleton. Vintage portable projection screens had better…",
+        "author": "Rain Noe",
+        "score": 3.155,
+        "published": "2026-12-04T16:00:00+00:00",
+        "published_label": "04/12"
+      },
+      {
+        "title": "D.R.K.'s Custom Cargo Bikes for Hauling Dogs",
+        "url": "https://www.core77.com/posts/146313/DRKs-Custom-Cargo-Bikes-for-Hauling-Dogs",
+        "meta_line": "`Core77` · 07/12 · Rain Noe",
+        "source_name": "Core77",
+        "source_category": "Design de Produto",
+        "summary": "Daniel Rayneau-Kirkhope is a British mathematical physicist with a PhD in Structural Design. After six years of working as a physics researcher, Rayneau-Kirkhope gave it up and moved to Italy to pursue his true passion: Making custom bicycles. He's been running D.R.K. Cycles since 2018 and produces gravel bikes,…",
+        "author": "Rain Noe",
+        "score": 1.905,
+        "published": "2026-12-07T16:00:00+00:00",
+        "published_label": "07/12"
+      },
+      {
+        "title": "A Soft-Bodied Twist-to-Deploy Gel Pen",
+        "url": "https://www.core77.com/posts/146077/A-Soft-Bodied-Twist-to-Deploy-Gel-Pen",
+        "meta_line": "`Core77` · 03/12 · Rain Noe",
+        "source_name": "Core77",
+        "source_category": "Design de Produto",
+        "summary": "Up until now, fanatically-designed stationery goods have been the domain of Japanese companies. But now Chinese brand Shanghai KACO throws their hat into the ring, with this Twist Gel Pen . While conventional pens rely on clicks and buttons, KACO takes a different approach to writing: less, but better. TWIST brings…",
+        "author": "Rain Noe",
+        "score": 1.905,
+        "published": "2026-12-03T16:00:00+00:00",
+        "published_label": "03/12"
+      }
+    ],
+    "Ferramentas": [
+      {
+        "title": "How to prevent drift in your design system",
+        "url": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
+        "meta_line": "`Figma Blog` · 03/12",
+        "source_name": "Figma Blog",
+        "source_category": "Ferramentas",
+        "summary": "Generated code can look right while losing the connections that make a design system maintainable. Here’s how to make sure your agent is using your components the way it should",
+        "author": "",
+        "score": 3.902,
+        "published": "2026-12-03T15:46:47+00:00",
+        "published_label": "03/12"
+      },
+      {
+        "title": "How we secure Figma’s multiplayer agent platform",
+        "url": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
+        "meta_line": "`Figma Blog` · 02/12",
+        "source_name": "Figma Blog",
+        "source_category": "Ferramentas",
+        "summary": "Sandboxing untrusted code is familiar, but giving it authority to act on behalf of a user in a shared file isn’t. Here’s how we isolate and limit agents in Figma Make and the Figma agent",
+        "author": "",
+        "score": 2.725,
+        "published": "2026-12-02T22:45:00+00:00",
+        "published_label": "02/12"
+      },
+      {
+        "title": "Australia is one of Figma’s most collaborative and AI-forward markets",
+        "url": "https://www.figma.com/blog/australia-team-collaboration-ai-adoption/",
+        "meta_line": "`Figma Blog` · 01/12",
+        "source_name": "Figma Blog",
+        "source_category": "Ferramentas",
+        "summary": "According to Figma’s new research, Australia is ahead of the global average on team collaboration and AI adoption. The quality of AI output is the next challenge",
+        "author": "",
+        "score": 2.394,
+        "published": "2026-12-01T15:00:00+00:00",
+        "published_label": "01/12"
+      }
+    ],
+    "Visual & Branding": [
+      {
+        "title": "The Daily Heller: A Multipurpose Toolkit of Spanish Decorative Type",
+        "url": "https://www.printmag.com/daily-heller/the-daily-heller-spains-midcentury-decorative-type-system/",
+        "meta_line": "`PRINT Magazine` · 07/12 · Steven Heller",
+        "source_name": "PRINT Magazine",
+        "source_category": "Visual & Branding",
+        "summary": "Letterform Archive releases 'Super-Veloz.'",
+        "author": "Steven Heller",
+        "score": 1.863,
+        "published": "2026-12-07T12:00:00+00:00",
+        "published_label": "07/12"
+      },
+      {
+        "title": "How typography became football's unlikely secret weapon",
+        "url": "https://www.creativebloq.com/features/how-typography-became-footballs-unlikely-secret-weapon",
+        "meta_line": "`Creative Bloq` · 06/12 · Natalie Fear",
+        "source_name": "Creative Bloq",
+        "source_category": "Visual & Branding",
+        "summary": "Monotype's Phil Garnham discusses how typefaces have become a symbol of sporting heritage",
+        "author": "Natalie Fear",
+        "score": 1.796,
+        "published": "2026-12-06T10:00:00+00:00",
+        "published_label": "06/12"
+      },
+      {
+        "title": "No Grit, No Pearl: Pearlfisher Dives Deeper to Rediscover Its Own Brilliance",
+        "url": "https://www.printmag.com/branding-identity-design/no-grit-no-pearl-pearlfisher-dives-deeper-to-rediscover-its-own-brilliance/",
+        "meta_line": "`PRINT Magazine` · 02/12 · Amelia Nash",
+        "source_name": "PRINT Magazine",
+        "source_category": "Visual & Branding",
+        "summary": "Pearlfisher has spent 35 years helping brands uncover what makes them distinctive. Now, the agency is turning that same thinking inward, revisiting its roots and sharpening its purpose around one central idea: diving deeper to surface brilliance. In an industry increasingly shaped by speed and automation, the refresh…",
+        "author": "Amelia Nash",
+        "score": 1.664,
+        "published": "2026-12-02T16:53:00+00:00",
+        "published_label": "02/12"
+      }
+    ],
+    "Web & Front-end": [
+      {
+        "title": "Let’s Create random() CSS Shapes",
+        "url": "https://css-tricks.com/random-css-shapes/",
+        "meta_line": "`CSS-Tricks` · 07/12 · Temani Afif",
+        "source_name": "CSS-Tricks",
+        "source_category": "Web & Front-end",
+        "summary": "In case you missed it, we got a new random() ! Follow along to master this new CSS feature while creating cool shapes! Let’s Create random() CSS Shapes originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well",
+        "author": "Temani Afif",
+        "score": 1.896,
+        "published": "2026-12-07T15:08:32+00:00",
+        "published_label": "07/12"
+      },
+      {
+        "title": "Look Harder: Anton Sokolov on Memory, Tokyo and the Worlds He Builds",
+        "url": "https://tympanus.net/codrops/2026/12/06/anton-sokolov-look-harder/",
+        "meta_line": "`Codrops` · 06/12 · Manoela Ilic",
+        "source_name": "Codrops",
+        "source_category": "Web & Front-end",
+        "summary": "Tokyo-based designer Anton Sokolov on keeping a journal in 3D, building his own tools, and rebuilding the places he can no longer walk back into",
+        "author": "Manoela Ilic",
+        "score": 1.58,
+        "published": "2026-12-06T08:51:41+00:00",
+        "published_label": "06/12"
+      }
+    ],
+    "Curadoria": [
+      {
+        "title": "Designing Google for the AI era",
+        "url": "https://design.google/library/google-ai-era-visual-identity",
+        "meta_line": "`Sidebar` · 07/12",
+        "source_name": "Sidebar",
+        "source_category": "Curadoria",
+        "summary": "How Google crafted a unified visual language for the AI era, blending hue-shifted colors, dynamic icons, and refined typography",
+        "author": "",
+        "score": 3.067,
+        "published": "2026-12-07T09:10:52+00:00",
+        "published_label": "07/12"
+      }
+    ],
+    "Teoria & Crítica": [
+      {
+        "title": "Cobranded Notebooks",
+        "url": "https://ia.net/topics/cobranded-ia-notebook",
+        "meta_line": "`iA — Topics` · 03/12 · iA Inc",
+        "source_name": "iA — Topics",
+        "source_category": "Teoria & Crítica",
+        "summary": "Our first collab is born. And it’s not exclusive",
+        "author": "iA Inc",
+        "score": 2.304,
+        "published": "2026-12-03T17:30:00+00:00",
+        "published_label": "03/12"
+      }
+    ]
+  }
+}
